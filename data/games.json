@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:38:40Z",
+  "generated_at": "2026-12-03T05:49:58Z",
   "accounts": {
     "itch": {
       "source": "itch",
@@ -104,29 +104,7 @@
       ],
       "description": "dark, roguelike, rts",
       "game_id": 3720025,
-      "screens": [
-        "https://img.itch.zone/aW1hZ2UvMzcyMDAyNS8yMzkyODg0Ny5naWY=/original/wY9FWk.gif",
-        "https://img.itch.zone/aW1hZ2UvMzcyMDAyNS8yMzkzMzIxNS5qcGc=/347x500/ln5aGN.jpg",
-        "https://img.itch.zone/aW1hZ2UvMzcyMDAyNS8yMzkzMzIxOC5qcGc=/347x500/62X1jK.jpg"
-      ],
-      "authors": [
-        {
-          "name": "SoMeshBoy",
-          "url": "https://someshboy.itch.io"
-        }
-      ],
-      "jams": [
-        {
-          "source": "itch",
-          "slug": "sibgamejam-nov-2025",
-          "title": "Siberian Game Jam - Ноябрь 2025",
-          "url": "https://itch.io/jam/sibgamejam-nov-2025",
-          "entries": 215,
-          "ratings": 4564,
-          "date_start": "2025-11-01",
-          "date_end": "2025-11-04"
-        }
-      ]
+      "jams": []
     },
     {
       "id": "itch/3645748",
@@ -302,45 +280,7 @@
       ],
       "description": "",
       "game_id": 3164624,
-      "screens": [
-        "https://img.itch.zone/aW1hZ2UvMzE2NDYyNC8xODkwNDg5My5wbmc=/347x500/zALueL.png",
-        "https://img.itch.zone/aW1hZ2UvMzE2NDYyNC8xODkwNDg5NS5wbmc=/347x500/PuhkAx.png",
-        "https://img.itch.zone/aW1hZ2UvMzE2NDYyNC8xODkwNDg5NC5wbmc=/347x500/mIvpGS.png"
-      ],
-      "tags": [
-        "Adventure",
-        "Free"
-      ],
-      "authors": [
-        {
-          "name": "SoMeshBoy",
-          "url": "https://someshboy.itch.io"
-        },
-        {
-          "name": "Илья",
-          "url": "https://shad1qq.itch.io"
-        },
-        {
-          "name": "GVPGerman",
-          "url": "https://gvpgerman.itch.io"
-        },
-        {
-          "name": "thenickto",
-          "url": "https://thenickto.itch.io"
-        }
-      ],
-      "jams": [
-        {
-          "source": "itch",
-          "slug": "gp-profit-jam-2",
-          "title": "GP Profit Jam #2 feat Pikabu",
-          "url": "https://itch.io/jam/gp-profit-jam-2",
-          "entries": 94,
-          "ratings": 1198,
-          "date_start": "2024-12-05",
-          "date_end": "2024-12-08"
-        }
-      ]
+      "jams": []
     },
     {
       "id": "myindie/overlord_kvv",
@@ -483,8 +423,12 @@
     "itch": {
       "url": "https://itch.io/profile/someshboy",
       "http": 200,
-      "len": 20925,
+      "len": 20503,
       "games_fetched": 8,
+      "game_page_notes": {
+        "itch/3720025": "game_page failed: HTTPError",
+        "itch/3164624": "game_page failed: HTTPError"
+      },
       "count": 8
     },
     "myindie": {
