@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:49:58Z",
+  "generated_at": "2026-12-04T06:31:23Z",
   "accounts": {
     "itch": {
       "source": "itch",
@@ -48,6 +48,10 @@
         "https://img.itch.zone/aW1hZ2UvNDMxMzI0MC8yODA4MTMyNC5qcGc=/347x500/HlECYT.jpg",
         "https://img.itch.zone/aW1hZ2UvNDMxMzI0MC8yODA4MTMyNS5qcGc=/347x500/mMWao7.jpg",
         "https://img.itch.zone/aW1hZ2UvNDMxMzI0MC8yODA4MTMyOC5qcGc=/347x500/V4e9ZK.jpg"
+      ],
+      "tags": [
+        "Strategy",
+        "Free"
       ],
       "authors": [
         {
@@ -104,7 +108,29 @@
       ],
       "description": "dark, roguelike, rts",
       "game_id": 3720025,
-      "jams": []
+      "screens": [
+        "https://img.itch.zone/aW1hZ2UvMzcyMDAyNS8yMzkyODg0Ny5naWY=/original/wY9FWk.gif",
+        "https://img.itch.zone/aW1hZ2UvMzcyMDAyNS8yMzkzMzIxNS5qcGc=/347x500/ln5aGN.jpg",
+        "https://img.itch.zone/aW1hZ2UvMzcyMDAyNS8yMzkzMzIxOC5qcGc=/347x500/62X1jK.jpg"
+      ],
+      "authors": [
+        {
+          "name": "SoMeshBoy",
+          "url": "https://someshboy.itch.io"
+        }
+      ],
+      "jams": [
+        {
+          "source": "itch",
+          "slug": "sibgamejam-nov-2025",
+          "title": "Siberian Game Jam - Ноябрь 2025",
+          "url": "https://itch.io/jam/sibgamejam-nov-2025",
+          "entries": 215,
+          "ratings": 4564,
+          "date_start": "2025-11-01",
+          "date_end": "2025-11-04"
+        }
+      ]
     },
     {
       "id": "itch/3645748",
@@ -121,6 +147,10 @@
       "screens": [
         "https://img.itch.zone/aW1hZ2UvMzY0NTc0OC8yMzU4ODc0NC5qcGc=/347x500/3I%2B33j.jpg",
         "https://img.itch.zone/aW1hZ2UvMzY0NTc0OC8yMzU4ODc0Ni5qcGc=/347x500/aoQkGs.jpg"
+      ],
+      "tags": [
+        "Puzzle",
+        "Free"
       ],
       "authors": [
         {
@@ -145,11 +175,9 @@
           "title": "emotionally loaded jam #2 🍂 fall 2025",
           "url": "https://itch.io/jam/emotionally-loaded-ii",
           "entries": 12,
-          "ratings": 7,
+          "ratings": 66,
           "date_start": "2025-09-14",
-          "date_end": "2025-10-14",
-          "place": "7th",
-          "score": 2.714
+          "date_end": "2025-10-14"
         }
       ]
     },
@@ -168,6 +196,10 @@
       "screens": [
         "https://img.itch.zone/aW1hZ2UvMzYyNDYxNi8yMTY5MjcyOC5wbmc=/347x500/LZ6hCe.png",
         "https://img.itch.zone/aW1hZ2UvMzYyNDYxNi8yMTY5Mjc0Ni5naWY=/original/kE43vF.gif"
+      ],
+      "tags": [
+        "Platformer",
+        "Free"
       ],
       "authors": [
         {
@@ -205,6 +237,10 @@
       "game_id": 3530433,
       "screens": [
         "https://img.itch.zone/aW1hZ2UvMzUzMDQzMy8yMTAzMDE5Mi5naWY=/original/akX6WL.gif"
+      ],
+      "tags": [
+        "Platformer",
+        "Free"
       ],
       "authors": [
         {
@@ -280,7 +316,45 @@
       ],
       "description": "",
       "game_id": 3164624,
-      "jams": []
+      "screens": [
+        "https://img.itch.zone/aW1hZ2UvMzE2NDYyNC8xODkwNDg5My5wbmc=/347x500/zALueL.png",
+        "https://img.itch.zone/aW1hZ2UvMzE2NDYyNC8xODkwNDg5NS5wbmc=/347x500/PuhkAx.png",
+        "https://img.itch.zone/aW1hZ2UvMzE2NDYyNC8xODkwNDg5NC5wbmc=/347x500/mIvpGS.png"
+      ],
+      "tags": [
+        "Adventure",
+        "Free"
+      ],
+      "authors": [
+        {
+          "name": "SoMeshBoy",
+          "url": "https://someshboy.itch.io"
+        },
+        {
+          "name": "Илья",
+          "url": "https://shad1qq.itch.io"
+        },
+        {
+          "name": "GVPGerman",
+          "url": "https://gvpgerman.itch.io"
+        },
+        {
+          "name": "thenickto",
+          "url": "https://thenickto.itch.io"
+        }
+      ],
+      "jams": [
+        {
+          "source": "itch",
+          "slug": "gp-profit-jam-2",
+          "title": "GP Profit Jam #2 feat Pikabu",
+          "url": "https://itch.io/jam/gp-profit-jam-2",
+          "entries": 94,
+          "ratings": 1198,
+          "date_start": "2024-12-05",
+          "date_end": "2024-12-08"
+        }
+      ]
     },
     {
       "id": "myindie/overlord_kvv",
@@ -350,7 +424,7 @@
       ],
       "stats": {
         "downloads": 15,
-        "views": 32,
+        "views": 33,
         "likes": 2
       },
       "jams": [
@@ -423,12 +497,8 @@
     "itch": {
       "url": "https://itch.io/profile/someshboy",
       "http": 200,
-      "len": 20503,
+      "len": 20499,
       "games_fetched": 8,
-      "game_page_notes": {
-        "itch/3720025": "game_page failed: HTTPError",
-        "itch/3164624": "game_page failed: HTTPError"
-      },
       "count": 8
     },
     "myindie": {
