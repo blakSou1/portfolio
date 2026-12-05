@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T06:31:23Z",
+  "generated_at": "2026-12-05T14:51:16Z",
   "accounts": {
     "itch": {
       "source": "itch",
@@ -175,9 +175,11 @@
           "title": "emotionally loaded jam #2 🍂 fall 2025",
           "url": "https://itch.io/jam/emotionally-loaded-ii",
           "entries": 12,
-          "ratings": 66,
+          "ratings": 7,
           "date_start": "2025-09-14",
-          "date_end": "2025-10-14"
+          "date_end": "2025-10-14",
+          "place": "7th",
+          "score": 2.714
         }
       ]
     },
@@ -196,10 +198,6 @@
       "screens": [
         "https://img.itch.zone/aW1hZ2UvMzYyNDYxNi8yMTY5MjcyOC5wbmc=/347x500/LZ6hCe.png",
         "https://img.itch.zone/aW1hZ2UvMzYyNDYxNi8yMTY5Mjc0Ni5naWY=/original/kE43vF.gif"
-      ],
-      "tags": [
-        "Platformer",
-        "Free"
       ],
       "authors": [
         {
@@ -279,6 +277,10 @@
         "https://img.itch.zone/aW1hZ2UvMzQwMDgyNC8yMDMxNTc3MS5wbmc=/347x500/jt1xc9.png",
         "https://img.itch.zone/aW1hZ2UvMzQwMDgyNC8yMDMxNTYxOS5wbmc=/347x500/sv6utR.png"
       ],
+      "tags": [
+        "Puzzle",
+        "Free"
+      ],
       "authors": [
         {
           "name": "SoMeshBoy",
@@ -320,10 +322,6 @@
         "https://img.itch.zone/aW1hZ2UvMzE2NDYyNC8xODkwNDg5My5wbmc=/347x500/zALueL.png",
         "https://img.itch.zone/aW1hZ2UvMzE2NDYyNC8xODkwNDg5NS5wbmc=/347x500/PuhkAx.png",
         "https://img.itch.zone/aW1hZ2UvMzE2NDYyNC8xODkwNDg5NC5wbmc=/347x500/mIvpGS.png"
-      ],
-      "tags": [
-        "Adventure",
-        "Free"
       ],
       "authors": [
         {
@@ -424,7 +422,7 @@
       ],
       "stats": {
         "downloads": 15,
-        "views": 33,
+        "views": 35,
         "likes": 2
       },
       "jams": [
@@ -497,7 +495,7 @@
     "itch": {
       "url": "https://itch.io/profile/someshboy",
       "http": 200,
-      "len": 20499,
+      "len": 20498,
       "games_fetched": 8,
       "count": 8
     },
