@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:34:17Z",
+  "generated_at": "2026-12-11T22:36:20Z",
   "accounts": {
     "itch": {
       "source": "itch",
@@ -49,10 +49,6 @@
         "https://img.itch.zone/aW1hZ2UvNDMxMzI0MC8yODA4MTMyNS5qcGc=/347x500/mMWao7.jpg",
         "https://img.itch.zone/aW1hZ2UvNDMxMzI0MC8yODA4MTMyOC5qcGc=/347x500/V4e9ZK.jpg"
       ],
-      "tags": [
-        "Strategy",
-        "Free"
-      ],
       "authors": [
         {
           "name": "SoMeshBoy",
@@ -78,10 +74,6 @@
         "https://img.itch.zone/aW1hZ2UvNDIyMzkyNi8yNTQyNzk2OS5wbmc=/347x500/%2Fn5iK%2B.png",
         "https://img.itch.zone/aW1hZ2UvNDIyMzkyNi8yNTQyNzk2Ny5wbmc=/347x500/sS3F1v.png",
         "https://img.itch.zone/aW1hZ2UvNDIyMzkyNi8yNTQyNzk3MC5wbmc=/347x500/qY%2BsYK.png"
-      ],
-      "tags": [
-        "Strategy",
-        "Free"
       ],
       "authors": [
         {
@@ -151,6 +143,10 @@
       "screens": [
         "https://img.itch.zone/aW1hZ2UvMzY0NTc0OC8yMzU4ODc0NC5qcGc=/347x500/3I%2B33j.jpg",
         "https://img.itch.zone/aW1hZ2UvMzY0NTc0OC8yMzU4ODc0Ni5qcGc=/347x500/aoQkGs.jpg"
+      ],
+      "tags": [
+        "Puzzle",
+        "Free"
       ],
       "authors": [
         {
@@ -272,39 +268,7 @@
       ],
       "description": "",
       "game_id": 3400824,
-      "screens": [
-        "https://img.itch.zone/aW1hZ2UvMzQwMDgyNC8yMDMxNTc5MS5wbmc=/347x500/GiGONm.png",
-        "https://img.itch.zone/aW1hZ2UvMzQwMDgyNC8yMDMxNTc3MS5wbmc=/347x500/jt1xc9.png",
-        "https://img.itch.zone/aW1hZ2UvMzQwMDgyNC8yMDMxNTYxOS5wbmc=/347x500/sv6utR.png"
-      ],
-      "tags": [
-        "Puzzle",
-        "Free"
-      ],
-      "authors": [
-        {
-          "name": "SoMeshBoy",
-          "url": "https://someshboy.itch.io"
-        },
-        {
-          "name": "Илья",
-          "url": "https://shad1qq.itch.io"
-        }
-      ],
-      "jams": [
-        {
-          "source": "itch",
-          "slug": "cgcjam",
-          "title": "CGCJam",
-          "url": "https://itch.io/jam/cgcjam",
-          "entries": 9,
-          "ratings": 3,
-          "date_start": "2025-03-14",
-          "date_end": "2025-03-18",
-          "place": "4th",
-          "score": 2.333
-        }
-      ]
+      "jams": []
     },
     {
       "id": "itch/3164624",
@@ -318,45 +282,7 @@
       ],
       "description": "",
       "game_id": 3164624,
-      "screens": [
-        "https://img.itch.zone/aW1hZ2UvMzE2NDYyNC8xODkwNDg5My5wbmc=/347x500/zALueL.png",
-        "https://img.itch.zone/aW1hZ2UvMzE2NDYyNC8xODkwNDg5NS5wbmc=/347x500/PuhkAx.png",
-        "https://img.itch.zone/aW1hZ2UvMzE2NDYyNC8xODkwNDg5NC5wbmc=/347x500/mIvpGS.png"
-      ],
-      "tags": [
-        "Adventure",
-        "Free"
-      ],
-      "authors": [
-        {
-          "name": "SoMeshBoy",
-          "url": "https://someshboy.itch.io"
-        },
-        {
-          "name": "Илья",
-          "url": "https://shad1qq.itch.io"
-        },
-        {
-          "name": "GVPGerman",
-          "url": "https://gvpgerman.itch.io"
-        },
-        {
-          "name": "thenickto",
-          "url": "https://thenickto.itch.io"
-        }
-      ],
-      "jams": [
-        {
-          "source": "itch",
-          "slug": "gp-profit-jam-2",
-          "title": "GP Profit Jam #2 feat Pikabu",
-          "url": "https://itch.io/jam/gp-profit-jam-2",
-          "entries": 94,
-          "ratings": 1198,
-          "date_start": "2024-12-05",
-          "date_end": "2024-12-08"
-        }
-      ]
+      "jams": []
     },
     {
       "id": "myindie/overlord_kvv",
@@ -499,8 +425,12 @@
     "itch": {
       "url": "https://itch.io/profile/someshboy",
       "http": 200,
-      "len": 20505,
+      "len": 20502,
       "games_fetched": 8,
+      "game_page_notes": {
+        "itch/3400824": "game_page failed: HTTPError",
+        "itch/3164624": "game_page failed: HTTPError"
+      },
       "count": 8
     },
     "myindie": {
