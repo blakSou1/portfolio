@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T21:12:14Z",
+  "generated_at": "2026-12-13T20:33:06Z",
   "accounts": {
     "itch": {
       "source": "itch",
@@ -44,6 +44,17 @@
       ],
       "description": "DeckBuilding, strategy, board game",
       "game_id": 4313240,
+      "screens": [
+        "https://img.itch.zone/aW1hZ2UvNDMxMzI0MC8yODA4MTMyNC5qcGc=/347x500/HlECYT.jpg",
+        "https://img.itch.zone/aW1hZ2UvNDMxMzI0MC8yODA4MTMyNS5qcGc=/347x500/mMWao7.jpg",
+        "https://img.itch.zone/aW1hZ2UvNDMxMzI0MC8yODA4MTMyOC5qcGc=/347x500/V4e9ZK.jpg"
+      ],
+      "authors": [
+        {
+          "name": "SoMeshBoy",
+          "url": "https://someshboy.itch.io"
+        }
+      ],
       "jams": []
     },
     {
@@ -63,10 +74,6 @@
         "https://img.itch.zone/aW1hZ2UvNDIyMzkyNi8yNTQyNzk2OS5wbmc=/347x500/%2Fn5iK%2B.png",
         "https://img.itch.zone/aW1hZ2UvNDIyMzkyNi8yNTQyNzk2Ny5wbmc=/347x500/sS3F1v.png",
         "https://img.itch.zone/aW1hZ2UvNDIyMzkyNi8yNTQyNzk3MC5wbmc=/347x500/qY%2BsYK.png"
-      ],
-      "tags": [
-        "Strategy",
-        "Free"
       ],
       "authors": [
         {
@@ -97,7 +104,29 @@
       ],
       "description": "dark, roguelike, rts",
       "game_id": 3720025,
-      "jams": []
+      "screens": [
+        "https://img.itch.zone/aW1hZ2UvMzcyMDAyNS8yMzkyODg0Ny5naWY=/original/wY9FWk.gif",
+        "https://img.itch.zone/aW1hZ2UvMzcyMDAyNS8yMzkzMzIxNS5qcGc=/347x500/ln5aGN.jpg",
+        "https://img.itch.zone/aW1hZ2UvMzcyMDAyNS8yMzkzMzIxOC5qcGc=/347x500/62X1jK.jpg"
+      ],
+      "authors": [
+        {
+          "name": "SoMeshBoy",
+          "url": "https://someshboy.itch.io"
+        }
+      ],
+      "jams": [
+        {
+          "source": "itch",
+          "slug": "sibgamejam-nov-2025",
+          "title": "Siberian Game Jam - Ноябрь 2025",
+          "url": "https://itch.io/jam/sibgamejam-nov-2025",
+          "entries": 215,
+          "ratings": 4564,
+          "date_start": "2025-11-01",
+          "date_end": "2025-11-04"
+        }
+      ]
     },
     {
       "id": "itch/3645748",
@@ -145,7 +174,7 @@
           "slug": "cgcjam2",
           "title": "CGC'Jam'2",
           "url": "https://itch.io/jam/cgcjam2",
-          "entries": 24,
+          "entries": null,
           "ratings": 3,
           "date_start": "2025-06-12",
           "date_end": "2025-06-16",
@@ -202,7 +231,35 @@
       ],
       "description": "",
       "game_id": 3400824,
-      "jams": []
+      "screens": [
+        "https://img.itch.zone/aW1hZ2UvMzQwMDgyNC8yMDMxNTc5MS5wbmc=/347x500/GiGONm.png",
+        "https://img.itch.zone/aW1hZ2UvMzQwMDgyNC8yMDMxNTc3MS5wbmc=/347x500/jt1xc9.png",
+        "https://img.itch.zone/aW1hZ2UvMzQwMDgyNC8yMDMxNTYxOS5wbmc=/347x500/sv6utR.png"
+      ],
+      "authors": [
+        {
+          "name": "SoMeshBoy",
+          "url": "https://someshboy.itch.io"
+        },
+        {
+          "name": "Илья",
+          "url": "https://shad1qq.itch.io"
+        }
+      ],
+      "jams": [
+        {
+          "source": "itch",
+          "slug": "cgcjam",
+          "title": "CGCJam",
+          "url": "https://itch.io/jam/cgcjam",
+          "entries": 9,
+          "ratings": 3,
+          "date_start": "2025-03-14",
+          "date_end": "2025-03-18",
+          "place": "4th",
+          "score": 2.333
+        }
+      ]
     },
     {
       "id": "itch/3164624",
@@ -249,8 +306,8 @@
           "slug": "gp-profit-jam-2",
           "title": "GP Profit Jam #2 feat Pikabu",
           "url": "https://itch.io/jam/gp-profit-jam-2",
-          "entries": null,
-          "ratings": null,
+          "entries": 94,
+          "ratings": 1198,
           "date_start": "2024-12-05",
           "date_end": "2024-12-08"
         }
@@ -400,10 +457,7 @@
       "len": 20505,
       "games_fetched": 8,
       "game_page_notes": {
-        "itch/4313240": "game_page failed: HTTPError",
-        "itch/3720025": "game_page failed: HTTPError",
-        "itch/3645748": "game_page failed: HTTPError",
-        "itch/3400824": "game_page failed: HTTPError"
+        "itch/3645748": "game_page failed: HTTPError"
       },
       "count": 8
     },
