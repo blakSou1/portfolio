@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:11:37Z",
+  "generated_at": "2026-12-20T11:19:58Z",
   "accounts": {
     "itch": {
       "source": "itch",
@@ -49,10 +49,6 @@
         "https://img.itch.zone/aW1hZ2UvNDMxMzI0MC8yODA4MTMyNS5qcGc=/347x500/mMWao7.jpg",
         "https://img.itch.zone/aW1hZ2UvNDMxMzI0MC8yODA4MTMyOC5qcGc=/347x500/V4e9ZK.jpg"
       ],
-      "tags": [
-        "Strategy",
-        "Free"
-      ],
       "authors": [
         {
           "name": "SoMeshBoy",
@@ -73,6 +69,30 @@
       ],
       "description": "casual, startegy, tower-defense",
       "game_id": 4223926,
+      "screens": [
+        "https://img.itch.zone/aW1hZ2UvNDIyMzkyNi8yNTQyNzk2My5wbmc=/347x500/LeJZf1.png",
+        "https://img.itch.zone/aW1hZ2UvNDIyMzkyNi8yNTQyNzk2OS5wbmc=/347x500/%2Fn5iK%2B.png",
+        "https://img.itch.zone/aW1hZ2UvNDIyMzkyNi8yNTQyNzk2Ny5wbmc=/347x500/sS3F1v.png",
+        "https://img.itch.zone/aW1hZ2UvNDIyMzkyNi8yNTQyNzk3MC5wbmc=/347x500/qY%2BsYK.png"
+      ],
+      "tags": [
+        "Strategy",
+        "Free"
+      ],
+      "authors": [
+        {
+          "name": "SoMeshBoy",
+          "url": "https://someshboy.itch.io"
+        },
+        {
+          "name": "Blezis",
+          "url": "https://blezis.itch.io"
+        },
+        {
+          "name": "Tausdei",
+          "url": "https://tausdei.itch.io"
+        }
+      ],
       "jams": []
     },
     {
@@ -88,33 +108,7 @@
       ],
       "description": "dark, roguelike, rts",
       "game_id": 3720025,
-      "screens": [
-        "https://img.itch.zone/aW1hZ2UvMzcyMDAyNS8yMzkyODg0Ny5naWY=/original/wY9FWk.gif",
-        "https://img.itch.zone/aW1hZ2UvMzcyMDAyNS8yMzkzMzIxNS5qcGc=/347x500/ln5aGN.jpg",
-        "https://img.itch.zone/aW1hZ2UvMzcyMDAyNS8yMzkzMzIxOC5qcGc=/347x500/62X1jK.jpg"
-      ],
-      "tags": [
-        "Strategy",
-        "Free"
-      ],
-      "authors": [
-        {
-          "name": "SoMeshBoy",
-          "url": "https://someshboy.itch.io"
-        }
-      ],
-      "jams": [
-        {
-          "source": "itch",
-          "slug": "sibgamejam-nov-2025",
-          "title": "Siberian Game Jam - Ноябрь 2025",
-          "url": "https://itch.io/jam/sibgamejam-nov-2025",
-          "entries": null,
-          "ratings": null,
-          "date_start": "2025-11-01",
-          "date_end": "2025-11-04"
-        }
-      ]
+      "jams": []
     },
     {
       "id": "itch/3645748",
@@ -198,9 +192,11 @@
           "title": "CGCJam",
           "url": "https://itch.io/jam/cgcjam",
           "entries": 9,
-          "ratings": 25,
+          "ratings": 3,
           "date_start": "2025-03-14",
-          "date_end": "2025-03-18"
+          "date_end": "2025-03-18",
+          "place": "4th",
+          "score": 2.333
         }
       ]
     },
@@ -393,10 +389,10 @@
     "itch": {
       "url": "https://itch.io/profile/someshboy",
       "http": 200,
-      "len": 20944,
+      "len": 20946,
       "games_fetched": 8,
       "game_page_notes": {
-        "itch/4223926": "game_page failed: HTTPError",
+        "itch/3720025": "game_page failed: HTTPError",
         "itch/3645748": "game_page failed: HTTPError",
         "itch/3624616": "game_page failed: HTTPError",
         "itch/3530433": "game_page failed: HTTPError"
@@ -406,7 +402,7 @@
     "myindie": {
       "url": "https://myindie.net/users/user/someshboy",
       "http": 200,
-      "len": 140286,
+      "len": 140288,
       "account": {
         "source": "myindie",
         "username": "someshboy",
