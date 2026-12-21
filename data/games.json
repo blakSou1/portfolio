@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:19:58Z",
+  "generated_at": "2026-12-21T13:44:35Z",
   "accounts": {
     "itch": {
       "source": "itch",
@@ -13,7 +13,7 @@
       "username": "someshboy",
       "url": "https://myindie.net/users/user/someshboy",
       "nickname": "SoMeshBoy",
-      "avatar": "https://storage.yandexcloud.net/myindie/users/f5a4277f-6fba-4768-86e4-49a6ee0db699/1767266649194.jpeg",
+      "avatar": "https://cdn.myindie-tech.net/users/f5a4277f-6fba-4768-86e4-49a6ee0db699/1767266649194.jpeg",
       "counts": {
         "games": 2,
         "likes": 0,
@@ -49,6 +49,10 @@
         "https://img.itch.zone/aW1hZ2UvNDMxMzI0MC8yODA4MTMyNS5qcGc=/347x500/mMWao7.jpg",
         "https://img.itch.zone/aW1hZ2UvNDMxMzI0MC8yODA4MTMyOC5qcGc=/347x500/V4e9ZK.jpg"
       ],
+      "tags": [
+        "Strategy",
+        "Free"
+      ],
       "authors": [
         {
           "name": "SoMeshBoy",
@@ -69,30 +73,6 @@
       ],
       "description": "casual, startegy, tower-defense",
       "game_id": 4223926,
-      "screens": [
-        "https://img.itch.zone/aW1hZ2UvNDIyMzkyNi8yNTQyNzk2My5wbmc=/347x500/LeJZf1.png",
-        "https://img.itch.zone/aW1hZ2UvNDIyMzkyNi8yNTQyNzk2OS5wbmc=/347x500/%2Fn5iK%2B.png",
-        "https://img.itch.zone/aW1hZ2UvNDIyMzkyNi8yNTQyNzk2Ny5wbmc=/347x500/sS3F1v.png",
-        "https://img.itch.zone/aW1hZ2UvNDIyMzkyNi8yNTQyNzk3MC5wbmc=/347x500/qY%2BsYK.png"
-      ],
-      "tags": [
-        "Strategy",
-        "Free"
-      ],
-      "authors": [
-        {
-          "name": "SoMeshBoy",
-          "url": "https://someshboy.itch.io"
-        },
-        {
-          "name": "Blezis",
-          "url": "https://blezis.itch.io"
-        },
-        {
-          "name": "Tausdei",
-          "url": "https://tausdei.itch.io"
-        }
-      ],
       "jams": []
     },
     {
@@ -108,7 +88,33 @@
       ],
       "description": "dark, roguelike, rts",
       "game_id": 3720025,
-      "jams": []
+      "screens": [
+        "https://img.itch.zone/aW1hZ2UvMzcyMDAyNS8yMzkyODg0Ny5naWY=/original/wY9FWk.gif",
+        "https://img.itch.zone/aW1hZ2UvMzcyMDAyNS8yMzkzMzIxNS5qcGc=/347x500/ln5aGN.jpg",
+        "https://img.itch.zone/aW1hZ2UvMzcyMDAyNS8yMzkzMzIxOC5qcGc=/347x500/62X1jK.jpg"
+      ],
+      "tags": [
+        "Strategy",
+        "Free"
+      ],
+      "authors": [
+        {
+          "name": "SoMeshBoy",
+          "url": "https://someshboy.itch.io"
+        }
+      ],
+      "jams": [
+        {
+          "source": "itch",
+          "slug": "sibgamejam-nov-2025",
+          "title": "Siberian Game Jam - Ноябрь 2025",
+          "url": "https://itch.io/jam/sibgamejam-nov-2025",
+          "entries": 215,
+          "ratings": 4564,
+          "date_start": "2025-11-01",
+          "date_end": "2025-11-04"
+        }
+      ]
     },
     {
       "id": "itch/3645748",
@@ -122,7 +128,42 @@
       ],
       "description": "puzzle",
       "game_id": 3645748,
-      "jams": []
+      "screens": [
+        "https://img.itch.zone/aW1hZ2UvMzY0NTc0OC8yMzU4ODc0NC5qcGc=/347x500/3I%2B33j.jpg",
+        "https://img.itch.zone/aW1hZ2UvMzY0NTc0OC8yMzU4ODc0Ni5qcGc=/347x500/aoQkGs.jpg"
+      ],
+      "tags": [
+        "Puzzle",
+        "Free"
+      ],
+      "authors": [
+        {
+          "name": "SoMeshBoy",
+          "url": "https://someshboy.itch.io"
+        }
+      ],
+      "jams": [
+        {
+          "source": "itch",
+          "slug": "daydream-jam",
+          "title": "Daydream Jam SkillUp",
+          "url": "https://itch.io/jam/daydream-jam",
+          "entries": null,
+          "ratings": null,
+          "date_start": null,
+          "date_end": null
+        },
+        {
+          "source": "itch",
+          "slug": "emotionally-loaded-ii",
+          "title": "emotionally loaded jam #2 🍂 fall 2025",
+          "url": "https://itch.io/jam/emotionally-loaded-ii",
+          "entries": null,
+          "ratings": null,
+          "date_start": null,
+          "date_end": null
+        }
+      ]
     },
     {
       "id": "itch/3624616",
@@ -136,7 +177,28 @@
       ],
       "description": "",
       "game_id": 3624616,
-      "jams": []
+      "screens": [
+        "https://img.itch.zone/aW1hZ2UvMzYyNDYxNi8yMTY5MjcyOC5wbmc=/347x500/LZ6hCe.png",
+        "https://img.itch.zone/aW1hZ2UvMzYyNDYxNi8yMTY5Mjc0Ni5naWY=/original/kE43vF.gif"
+      ],
+      "authors": [
+        {
+          "name": "SoMeshBoy",
+          "url": "https://someshboy.itch.io"
+        }
+      ],
+      "jams": [
+        {
+          "source": "itch",
+          "slug": "cgcjam2",
+          "title": "CGC'Jam'2",
+          "url": "https://itch.io/jam/cgcjam2",
+          "entries": 24,
+          "ratings": 72,
+          "date_start": "2025-06-12",
+          "date_end": "2025-06-16"
+        }
+      ]
     },
     {
       "id": "itch/3530433",
@@ -151,7 +213,27 @@
       ],
       "description": "The way of the lonely",
       "game_id": 3530433,
-      "jams": []
+      "screens": [
+        "https://img.itch.zone/aW1hZ2UvMzUzMDQzMy8yMTAzMDE5Mi5naWY=/original/akX6WL.gif"
+      ],
+      "authors": [
+        {
+          "name": "SoMeshBoy",
+          "url": "https://someshboy.itch.io"
+        }
+      ],
+      "jams": [
+        {
+          "source": "itch",
+          "slug": "sibgamejam-may-2025",
+          "title": "Siberian Game Jam - Май 2025",
+          "url": "https://itch.io/jam/sibgamejam-may-2025",
+          "entries": 217,
+          "ratings": 4805,
+          "date_start": "2025-05-01",
+          "date_end": "2025-05-04"
+        }
+      ]
     },
     {
       "id": "itch/3400824",
@@ -166,39 +248,7 @@
       ],
       "description": "",
       "game_id": 3400824,
-      "screens": [
-        "https://img.itch.zone/aW1hZ2UvMzQwMDgyNC8yMDMxNTc5MS5wbmc=/347x500/GiGONm.png",
-        "https://img.itch.zone/aW1hZ2UvMzQwMDgyNC8yMDMxNTc3MS5wbmc=/347x500/jt1xc9.png",
-        "https://img.itch.zone/aW1hZ2UvMzQwMDgyNC8yMDMxNTYxOS5wbmc=/347x500/sv6utR.png"
-      ],
-      "tags": [
-        "Puzzle",
-        "Free"
-      ],
-      "authors": [
-        {
-          "name": "SoMeshBoy",
-          "url": "https://someshboy.itch.io"
-        },
-        {
-          "name": "Илья",
-          "url": "https://shad1qq.itch.io"
-        }
-      ],
-      "jams": [
-        {
-          "source": "itch",
-          "slug": "cgcjam",
-          "title": "CGCJam",
-          "url": "https://itch.io/jam/cgcjam",
-          "entries": 9,
-          "ratings": 3,
-          "date_start": "2025-03-14",
-          "date_end": "2025-03-18",
-          "place": "4th",
-          "score": 2.333
-        }
-      ]
+      "jams": []
     },
     {
       "id": "itch/3164624",
@@ -212,48 +262,14 @@
       ],
       "description": "",
       "game_id": 3164624,
-      "screens": [
-        "https://img.itch.zone/aW1hZ2UvMzE2NDYyNC8xODkwNDg5My5wbmc=/347x500/zALueL.png",
-        "https://img.itch.zone/aW1hZ2UvMzE2NDYyNC8xODkwNDg5NS5wbmc=/347x500/PuhkAx.png",
-        "https://img.itch.zone/aW1hZ2UvMzE2NDYyNC8xODkwNDg5NC5wbmc=/347x500/mIvpGS.png"
-      ],
-      "authors": [
-        {
-          "name": "SoMeshBoy",
-          "url": "https://someshboy.itch.io"
-        },
-        {
-          "name": "Илья",
-          "url": "https://shad1qq.itch.io"
-        },
-        {
-          "name": "GVPGerman",
-          "url": "https://gvpgerman.itch.io"
-        },
-        {
-          "name": "thenickto",
-          "url": "https://thenickto.itch.io"
-        }
-      ],
-      "jams": [
-        {
-          "source": "itch",
-          "slug": "gp-profit-jam-2",
-          "title": "GP Profit Jam #2 feat Pikabu",
-          "url": "https://itch.io/jam/gp-profit-jam-2",
-          "entries": 94,
-          "ratings": 1198,
-          "date_start": "2024-12-05",
-          "date_end": "2024-12-08"
-        }
-      ]
+      "jams": []
     },
     {
       "id": "myindie/overlord_kvv",
       "title": "Overlord",
       "source": "myindie",
       "url": "https://myindie.net/games/game/overlord_kvv",
-      "cover": "https://storage.yandexcloud.net/myindie/games/34bae5bc-f3a1-42e7-8ab1-61061631aa42/tumb_b_64hrhqighojqwi.png",
+      "cover": "https://cdn.myindie-tech.net/games/34bae5bc-f3a1-42e7-8ab1-61061631aa42/tumb_b_64hrhqighojqwi.png",
       "genre": "Arcade",
       "platforms": [
         "windows"
@@ -280,7 +296,7 @@
         }
       ],
       "screens": [
-        "https://storage.yandexcloud.net/myindie/games/34bae5bc-f3a1-42e7-8ab1-61061631aa42/tumb_b_64hrhqighojqwi.png"
+        "https://cdn.myindie-tech.net/games/34bae5bc-f3a1-42e7-8ab1-61061631aa42/tumb_b_64hrhqighojqwi.png"
       ],
       "tags": [
         "Arcade"
@@ -306,7 +322,7 @@
       "title": "Bones in my swords",
       "source": "myindie",
       "url": "https://myindie.net/games/game/bones-in-my-swords",
-      "cover": "https://storage.yandexcloud.net/myindie/games/d9a90510-e2c2-4970-b518-a823a0acf9bf/tumb_b_rqr1myhubpc4y2.png",
+      "cover": "https://cdn.myindie-tech.net/games/d9a90510-e2c2-4970-b518-a823a0acf9bf/tumb_b_rqr1myhubpc4y2.png",
       "genre": "Puzzle",
       "platforms": [
         "windows"
@@ -333,7 +349,7 @@
         }
       ],
       "screens": [
-        "https://storage.yandexcloud.net/myindie/games/d9a90510-e2c2-4970-b518-a823a0acf9bf/tumb_b_rqr1myhubpc4y2.png"
+        "https://cdn.myindie-tech.net/games/d9a90510-e2c2-4970-b518-a823a0acf9bf/tumb_b_rqr1myhubpc4y2.png"
       ],
       "tags": [
         "Puzzle"
@@ -389,26 +405,25 @@
     "itch": {
       "url": "https://itch.io/profile/someshboy",
       "http": 200,
-      "len": 20946,
+      "len": 20940,
       "games_fetched": 8,
       "game_page_notes": {
-        "itch/3720025": "game_page failed: HTTPError",
-        "itch/3645748": "game_page failed: HTTPError",
-        "itch/3624616": "game_page failed: HTTPError",
-        "itch/3530433": "game_page failed: HTTPError"
+        "itch/4223926": "game_page failed: HTTPError",
+        "itch/3400824": "game_page failed: HTTPError",
+        "itch/3164624": "game_page failed: HTTPError"
       },
       "count": 8
     },
     "myindie": {
       "url": "https://myindie.net/users/user/someshboy",
       "http": 200,
-      "len": 140288,
+      "len": 140230,
       "account": {
         "source": "myindie",
         "username": "someshboy",
         "url": "https://myindie.net/users/user/someshboy",
         "nickname": "SoMeshBoy",
-        "avatar": "https://storage.yandexcloud.net/myindie/users/f5a4277f-6fba-4768-86e4-49a6ee0db699/1767266649194.jpeg",
+        "avatar": "https://cdn.myindie-tech.net/users/f5a4277f-6fba-4768-86e4-49a6ee0db699/1767266649194.jpeg",
         "counts": {
           "games": 2,
           "likes": 0,
