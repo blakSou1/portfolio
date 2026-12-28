@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:17:42Z",
+  "generated_at": "2026-12-28T15:00:28Z",
   "accounts": {
     "itch": {
       "source": "itch",
@@ -16,10 +16,7 @@
       "avatar": "https://cdn.myindie-tech.net/users/f5a4277f-6fba-4768-86e4-49a6ee0db699/1767266649194.jpeg",
       "counts": {
         "games": 2,
-        "likes": 0,
-        "subscribers": 0,
-        "comments": 1,
-        "reviews": 0
+        "subscribers": 0
       },
       "score": 1
     },
@@ -48,10 +45,6 @@
         "https://img.itch.zone/aW1hZ2UvNDMxMzI0MC8yODA4MTMyNC5qcGc=/347x500/HlECYT.jpg",
         "https://img.itch.zone/aW1hZ2UvNDMxMzI0MC8yODA4MTMyNS5qcGc=/347x500/mMWao7.jpg",
         "https://img.itch.zone/aW1hZ2UvNDMxMzI0MC8yODA4MTMyOC5qcGc=/347x500/V4e9ZK.jpg"
-      ],
-      "tags": [
-        "Strategy",
-        "Free"
       ],
       "authors": [
         {
@@ -116,10 +109,6 @@
         "https://img.itch.zone/aW1hZ2UvMzcyMDAyNS8yMzkyODg0Ny5naWY=/original/wY9FWk.gif",
         "https://img.itch.zone/aW1hZ2UvMzcyMDAyNS8yMzkzMzIxNS5qcGc=/347x500/ln5aGN.jpg",
         "https://img.itch.zone/aW1hZ2UvMzcyMDAyNS8yMzkzMzIxOC5qcGc=/347x500/62X1jK.jpg"
-      ],
-      "tags": [
-        "Strategy",
-        "Free"
       ],
       "authors": [
         {
@@ -203,10 +192,6 @@
         "https://img.itch.zone/aW1hZ2UvMzYyNDYxNi8yMTY5MjcyOC5wbmc=/347x500/LZ6hCe.png",
         "https://img.itch.zone/aW1hZ2UvMzYyNDYxNi8yMTY5Mjc0Ni5naWY=/original/kE43vF.gif"
       ],
-      "tags": [
-        "Platformer",
-        "Free"
-      ],
       "authors": [
         {
           "name": "SoMeshBoy",
@@ -244,10 +229,6 @@
       "screens": [
         "https://img.itch.zone/aW1hZ2UvMzUzMDQzMy8yMTAzMDE5Mi5naWY=/original/akX6WL.gif"
       ],
-      "tags": [
-        "Platformer",
-        "Free"
-      ],
       "authors": [
         {
           "name": "SoMeshBoy",
@@ -284,10 +265,6 @@
         "https://img.itch.zone/aW1hZ2UvMzQwMDgyNC8yMDMxNTc5MS5wbmc=/347x500/GiGONm.png",
         "https://img.itch.zone/aW1hZ2UvMzQwMDgyNC8yMDMxNTc3MS5wbmc=/347x500/jt1xc9.png",
         "https://img.itch.zone/aW1hZ2UvMzQwMDgyNC8yMDMxNTYxOS5wbmc=/347x500/sv6utR.png"
-      ],
-      "tags": [
-        "Puzzle",
-        "Free"
       ],
       "authors": [
         {
@@ -417,7 +394,7 @@
           "url": "https://myindie.net/users/user/tausdei"
         }
       ],
-      "published": "2026-01-26"
+      "published": "2026-02-03"
     },
     {
       "id": "myindie/bones-in-my-swords",
@@ -478,7 +455,7 @@
           "url": "https://myindie.net/users/user/nam"
         }
       ],
-      "published": "2026-01-06"
+      "published": "2026-01-12"
     },
     {
       "id": "sibgamejam/inkdarkunk",
@@ -514,7 +491,7 @@
     "myindie": {
       "url": "https://myindie.net/users/user/someshboy",
       "http": 200,
-      "len": 140230,
+      "len": 129964,
       "account": {
         "source": "myindie",
         "username": "someshboy",
@@ -523,10 +500,7 @@
         "avatar": "https://cdn.myindie-tech.net/users/f5a4277f-6fba-4768-86e4-49a6ee0db699/1767266649194.jpeg",
         "counts": {
           "games": 2,
-          "likes": 0,
-          "subscribers": 0,
-          "comments": 1,
-          "reviews": 0
+          "subscribers": 0
         },
         "score": 1
       },
